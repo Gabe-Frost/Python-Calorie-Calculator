@@ -13,3 +13,7 @@ try:
 except ValueError:
     print("\nPlease enter valid numbers next time.")
     exit()
+    
+# Task 4 
+daily_surplus = intake - maintenance
+weekly_change = (daily_surplus * 7) / 3500
