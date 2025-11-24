@@ -25,3 +25,8 @@ elif weekly_change < 0:
     print(f"\nYou are on track to lose {abs(weekly_change):.2f} pounds this week.")
 else:
     print("\nYou are on track to maintain your weight this week.")
+    
+#task 6 - Motivational Message
+    
+print(f"Keep up the good work!")
+    
