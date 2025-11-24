@@ -17,3 +17,11 @@ except ValueError:
 # Task 4 
 daily_surplus = intake - maintenance
 weekly_change = (daily_surplus * 7) / 3500
+
+# Task 5
+if weekly_change > 0:
+    print(f"\nYou are on track to gain {weekly_change:.2f} pounds this week.")
+elif weekly_change < 0:
+    print(f"\nYou are on track to lose {abs(weekly_change):.2f} pounds this week.")
+else:
+    print("\nYou are on track to maintain your weight this week.")
